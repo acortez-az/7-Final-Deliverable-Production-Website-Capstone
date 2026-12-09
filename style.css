@@ -917,33 +917,34 @@
             height: 70px;
             background-size: cover;
         }
+    }
 
-        @media (max-width: 600px) {
+    @media (max-width: 600px) {
         .char-profile-card {
             flex-direction: column;
             text-align: center;
         }
+
         .char-info-box {
             align-items: center;
         }
 
-        @media (prefers-reduced-motion: reduce) {
-        .overlapping-logo {
-                animation: none;
-            }
-            .nav-item {
-                transition: none;
-            }
-        }
-
-        @media (max-width: 600px) {
         .modal-section {
             flex-direction: column;
             text-align: center;
         }
     }
-}
 
+    @media (prefers-reduced-motion: reduce) {
+        .overlapping-logo {
+            animation: none;
+        }
+
+        .nav-item {
+            transition: none;
+        }
+    }
+}
 
 /* PRINT STYLES */
 
@@ -963,7 +964,6 @@
         a {
             text-decoration: underline;
             color: #000000;
-        }
         }
     }
 }
