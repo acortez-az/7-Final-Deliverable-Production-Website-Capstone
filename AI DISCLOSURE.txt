@@ -1,0 +1,8 @@
+AI may help organize documentation or troubleshoot. You must verify all code, content, evidence, sources, accessibility claims, and release claims yourself.
+
+
+AI Disclosure: AI tools (CHATGPT) were used to assist with brainstorming, organizing and formatting my evidence files, and refining sections of my capstone documentation and technical notes with grammar and making sure I didn't miss details. All HTML/CSS code, testing, verification and final decisions were reviewed and verified by me.
+
+Evidence was conducted by me and I included screenshots of my most important findings. All content provided by AI when helping me was reviewed by me to make sure the AI did not make up anything.
+
+I also used AI to help suggest better phrasing when describing things, to make my evidence notes more clear and professional.
